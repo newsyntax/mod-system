@@ -1,0 +1,20 @@
+@font-face {
+  font-family: "light";
+  src: url("/fonts/IRANYEKANX-LIGHT.TTF") format(truetype);
+}
+@font-face {
+  font-family: "regular";
+  src: url("/fonts/IRANYEKANX-REGULAR.TTF") format(truetype);
+}
+@font-face {
+  font-family: "bold";
+  src: url("/fonts/IRANYEKANX-BOLD.TTF") format(truetype);
+}
+@font-face {
+  font-family: "black";
+  src: url("/fonts/IRANYEKANX-BLACK.TTF") format(truetype);
+}
+@font-face {
+  font-family: "extra-black";
+  src: url("/fonts/IRANYEKANX-EXTRABLACK.TTF") format(truetype);
+}
