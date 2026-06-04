@@ -2,10 +2,11 @@
 let swiper = new Swiper(".mySwiper", {
   slidesPerView: 1,
   spaceBetween: 48,
-  pagination: {
-    el: ".swiper-pagination",
-    clickable: true,
+  navigation: {
+    nextEl: ".custom_nav_btn_next",
+    prevEl: ".custom_nav_btn_prev",
   },
+  
 });
 
 // mobile nav
