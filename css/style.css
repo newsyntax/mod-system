@@ -789,3 +789,19 @@ section {
   background-size: contain;
   background-repeat: no-repeat;
 }
+
+.desktop_footer_wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 6rem;
+}
+
+.desktop_footer .footer_rights_text {
+  margin: 0 auto;
+  font-size: 1.8rem;
+  max-width: 24rem;
+  text-align: center;
+  text-shadow: 0 0 1.6rem var(--primery-color-50);
+  margin-top: 4rem;
+}
