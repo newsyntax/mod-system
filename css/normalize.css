@@ -355,17 +355,17 @@ template {
 ::before,
 html,
 h1,
-a {
+a, li, address {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
   text-decoration: none;
   font-weight: normal;
   color: var(--text-color);
+  list-style-type: none;
+  font-style: normal;
 }
-* {
-  cursor: default;
-}
+
 
 img {
   display: inline-block;
@@ -377,6 +377,8 @@ input,a {
   outline: none;
   border: none;
 }
+
+
 
 html{
   scroll-behavior: smooth;

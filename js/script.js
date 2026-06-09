@@ -6,7 +6,28 @@ let swiper = new Swiper(".mySwiper", {
     nextEl: ".custom_nav_btn_next",
     prevEl: ".custom_nav_btn_prev",
   },
-  
+  breakpoints: {
+    576: {
+      slidesPerView: 2,
+      spaceBetween: 200,
+    },
+    768: {
+      slidesPerView: 3,
+      spaceBetween: 340,
+    },
+    992: {
+      slidesPerView: 3,
+      spaceBetween: 150,
+    },
+    1200: {
+      slidesPerView: 4,
+      spaceBetween: 320,
+    },
+    1400: {
+      slidesPerView: 4,
+      spaceBetween: 80,
+    },
+  },
 });
 
 // mobile nav
