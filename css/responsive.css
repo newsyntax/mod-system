@@ -78,7 +78,7 @@
   .mySwiper::before {
     position: absolute;
     content: "";
-    width: 16%;
+    width: 6%;
     height: 100%;
     left: 0;
     bottom: 0;
@@ -180,24 +180,29 @@
   .custom_nav_btn_next_desktop {
     padding: 1rem;
   }
+
+  .product_button,
+  .product_button_favorit,
+  .custom_nav_btn_prev,
+  .custom_nav_btn_next {
+    cursor: pointer;
+  }
 }
 @media (min-width: 1200px) {
   .container {
     width: 1140px;
   }
 
-
   .swiper-wrapper {
     padding-right: 2rem;
   }
 
-    .mobile_footer {
+  .mobile_footer {
     display: none;
   }
 
   .desktop_footer {
     display: block;
-    
   }
 }
 
@@ -205,9 +210,6 @@
   .container {
     width: 1320px;
   }
-
-  
-
 }
 
 @media (min-width: 1600px) {
