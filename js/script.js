@@ -40,3 +40,21 @@ mobileNavLinks.forEach((item) => {
     item.classList.add("nav_link--active");
   });
 });
+
+window.addEventListener("load", () => {
+  if (location.hash === "#articles-section") {
+    mobileNavLinks.forEach((item) => {
+      item.classList.remove("nav_link--active");
+    });
+    document
+      .querySelector(".nav_link_articles")
+      .classList.add("nav_link--active");
+  } else if (location.hash === "#category-section") {
+    mobileNavLinks.forEach((item) => {
+      item.classList.remove("nav_link--active");
+    });
+    document
+      .querySelector(".nav_link_categories")
+      .classList.add("nav_link--active");
+  }
+});

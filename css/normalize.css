@@ -355,7 +355,10 @@ template {
 ::before,
 html,
 h1,
-a, li, address {
+a,
+li,
+address,
+strong {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -366,20 +369,18 @@ a, li, address {
   font-style: normal;
 }
 
-
 img {
   display: inline-block;
   width: 100%;
 }
 
 button,
-input,a {
+input,
+a {
   outline: none;
   border: none;
 }
 
-
-
-html{
+html {
   scroll-behavior: smooth;
 }
