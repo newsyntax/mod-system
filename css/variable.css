@@ -1,15 +1,15 @@
 :root.dark_theme {
   --primery-color: #e23e57;
 
-  --primery-color-30: rgba(226, 62, 87, 0.3); 
-  --primery-color-50: rgba(226, 62, 87, 0.5); 
+  --primery-color-30: rgba(226, 62, 87, 0.3);
+  --primery-color-50: rgba(226, 62, 87, 0.5);
 
   --primery-shade-500: #711f2c;
   --primery-shade-400: #882534;
   --primery-shade-300: #9e2b3d;
   --primery-shade-200: #b53246;
   --primery-shade-100: #cb384e;
-  
+
   --primery-tint-500: #e55168;
   --primery-tint-400: #e86579;
   --primery-tint-300: #eb7889;
@@ -27,8 +27,9 @@
   --text-color-2: #9ea1b0;
   --text-color-3: #686f85;
 
-
-  --success-color: #00A857;
+  --success-color: #00a857;
+  --success-shade-300: #00763d;
   --success-color-30: rgba(0, 168, 87, 0.3);
 
+  --error-color: #91071c;
 }
