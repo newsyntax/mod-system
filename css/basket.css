@@ -111,6 +111,7 @@ header {
   text-align: center;
   gap: 1.6rem;
   padding: 0.8rem;
+  height: max-content;
 }
 .step_content_product_offer {
   position: absolute;
@@ -162,6 +163,7 @@ header {
   border-radius: 1.6rem;
   background-color: var(--bg-color-2);
   border: 0.5px solid var(--bg-color-3);
+  margin-top: 2.4rem;
 }
 .mobile_step_bottom_wrapper {
   padding: 1.6rem;
@@ -189,6 +191,21 @@ header {
   align-items: center;
   justify-content: space-between;
   gap: 1.6rem;
+  flex-wrap: wrap;
+}
+
+.step_content_products_wrapper {
+  overflow-y: scroll;
+  height: 100vh;
+  padding-left: 2.4rem;
+}
+
+.step_content_products_wrapper::-webkit-scrollbar {
+  background-color: var(--bg-color-2);
+  width: 1rem;
+}
+.step_content_products_wrapper::-webkit-scrollbar-thumb {
+  background-color: var(--bg-color-3);
 }
 
 .mobile_step_bottom_btn {
@@ -200,7 +217,7 @@ header {
   font-size: 1.4rem;
 }
 .mobile_step_botoom_btn_next {
-  width: 70%;
+  width: 60%;
   background-color: var(--success-shade-300);
   border: 1px solid var(--success-color);
 }
@@ -210,8 +227,42 @@ header {
 
   width: 30%;
 }
-.mobile_step_botoom_btn_cancel {
+.mobile_step_botoom_btn_cancel,
+.mobile_step_botoom_btn_edit {
   background-color: var(--error-color);
   border: 1px solid var(--primery-shade-100);
   width: 100%;
 }
+
+.desktop_step_bottom {
+  display: none;
+}
+
+.hide_price .mobile_step_bottom_price_wrapper {
+  display: none;
+}
+
+.mobile_step_botoom_btn_edit {
+  display: none;
+}
+
+.edit_info .mobile_step_botoom_btn_edit {
+  display: flex;
+}
+
+.user_info_wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.step_content_address,
+.step_content_phone_number {
+  background-color: var(--bg-color-3);
+  padding: 1.6rem;
+  text-align: right;
+  border-radius: 1.6rem;
+  color: var(--text-color-3);
+}
+
+

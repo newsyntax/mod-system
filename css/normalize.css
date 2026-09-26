@@ -376,7 +376,7 @@ img {
 
 button,
 input,
-a {
+a, textarea {
   outline: none;
   border: none;
 }
